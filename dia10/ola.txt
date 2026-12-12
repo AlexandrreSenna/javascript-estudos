@@ -1,0 +1,29 @@
+//declaração de variável
+let nome = "Ana"; // let = var mutavel
+const PI = 3.14; // const = inmutavel
+
+console.log(nome)// print
+
+console.log(`Olá, ${nome}`)// .format
+
+true / false //escrito tudo em minusculo
+
+if (x > 3){ //if 
+
+}
+
+else if // elif
+
+&&, ||, ! // and, or, not
+
+=== // ==
+
+Texto.length // len
+
+Math.floor(7 / 2) // 7// 2
+
+2**3 // 2**3
+
+/* a unica função da identação no javascript é para
+organização, pois a {} definem o bloco *\
+
