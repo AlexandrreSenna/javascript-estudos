@@ -1,2 +1,5 @@
-# javascript-estudos
-aprendendo java script.
+# JavaScript: estudos
+
+Exercícios do meu estudo de JavaScript, dia a dia.
+
+- dia10: variáveis, tipos, operadores e condições
